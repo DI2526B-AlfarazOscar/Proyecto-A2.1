@@ -1,0 +1,41 @@
+﻿<Window x:Class="AdivinaNumero.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AdivinaNumero"
+        mc:Ignorable="d"
+        Title="Adivina Número" Height="240" Width="517">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Adivina un número entre 0 y 100"
+                   FontSize="18"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,20"/>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10">
+            <TextBlock Text="Tu número: " VerticalAlignment="Center" FontSize="14"/>
+            <TextBox x:Name="txtNumero" Width="80" Margin="10,0"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10">
+            <Button Click="btnComprobar" Content="Comprobar" Width="100" Margin="5"/>
+            <Button Click="btnReiniciar" Content="Reiniciar" Width="100" Margin="5"/>
+        </StackPanel>
+
+        <TextBlock x:Name="lblResultado"
+                   Grid.Row="3"
+                   Text="Introduce un número y pulsa Comprobar."
+                   FontSize="14"
+                   TextAlignment="Center"
+                   VerticalAlignment="Center"
+                   Margin="10"/>
+    </Grid>
+</Window>

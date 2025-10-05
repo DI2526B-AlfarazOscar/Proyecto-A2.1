@@ -1,0 +1,33 @@
+﻿<Window x:Class="Opacidad.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Opacidad"
+        mc:Ignorable="d"
+        Title="Opacidad" Height="450" Width="800">
+    <Grid>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="20">
+            <Image x:Name="img1" Source="C:\Users\Óscar\source\repos\AdivinaNumero\Opacidad\Assets\episodioIV.jpg" 
+                   Width="220" Height="320" 
+                   Opacity="0.5"
+                   Stretch="UniformToFill"
+                   MouseEnter="Imagen_MouseEvento"
+                   MouseLeave="Imagen_MouseEvento"/>
+
+            <Image x:Name="img2" Source="C:\Users\Óscar\source\repos\AdivinaNumero\Opacidad\Assets\episodioV.jpg" 
+                   Width="220" Height="320" 
+                   Opacity="0.5"
+                   Stretch="UniformToFill"
+                   MouseEnter="Imagen_MouseEvento"
+                   MouseLeave="Imagen_MouseEvento"/>
+
+            <Image x:Name="img3" Source="C:\Users\Óscar\source\repos\AdivinaNumero\Opacidad\Assets\episodioVI.jpg" 
+                   Width="220" Height="320" 
+                   Opacity="0.5"
+                   Stretch="UniformToFill"
+                   MouseEnter="Imagen_MouseEvento"
+                   MouseLeave="Imagen_MouseEvento"/>
+        </StackPanel>
+    </Grid>
+</Window>

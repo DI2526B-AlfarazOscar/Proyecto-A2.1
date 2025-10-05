@@ -1,0 +1,53 @@
+﻿<Window x:Class="CalculadoraBasica.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CalculadoraBasica"
+        mc:Ignorable="d"
+        Title="Calculadora Basica" Height="268" Width="830">
+    <Grid>
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Text="Calculadora Básica" 
+                   FontSize="18" 
+                   FontWeight="Bold" 
+                   HorizontalAlignment="Center" 
+                   Margin="0,0,0,20"/>
+
+            <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,5">
+                <TextBlock Text="Número 1:" VerticalAlignment="Center" Width="80"/>
+                <TextBox x:Name="txtNumero1" Width="200"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,5">
+                <TextBlock Text="Operador (+, -, *, /):" VerticalAlignment="Center" Width="130"/>
+                <TextBox x:Name="txtOperador" Width="50" TextChanged="txtOperador_TextChanged"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="3" Orientation="Horizontal" Margin="0,5">
+                <TextBlock Text="Número 2:" VerticalAlignment="Center" Width="80"/>
+                <TextBox x:Name="txtNumero2" Width="200"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="4" Orientation="Horizontal" Margin="0,10">
+                <TextBlock Text="Resultado:" VerticalAlignment="Center" Width="80"/>
+                <TextBox x:Name="txtResultado" Width="200" IsReadOnly="True"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="5" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,15">
+                <Button x:Name="btnCalcular" Content="Calcular" Width="84" Margin="5" 
+                    Click="btnCalcular_Click" IsDefault="True" IsEnabled="False" Height="29"/>
+                <Button x:Name="btnLimpiar" Content="Limpiar" Width="84" 
+                    Click="btnLimpiar_Click" IsCancel="True" Height="29"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>

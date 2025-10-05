@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="AdivinaNumero/AdivinaNumero.csproj" />
+  <Project Path="CalculadoraBasica/CalculadoraBasica.csproj" Id="d130d014-233c-47be-9fba-343e2e1e516c" />
+  <Project Path="CaracteresLimitados/CaracteresLimitados.csproj" Id="1ed233a6-05eb-4a13-9e3f-b9b0a6bf3f29" />
+  <Project Path="CuadrosTexto/CuadrosTexto.csproj" Id="1cfbb8ef-3f42-48f3-97bc-c82dd2bd0f3e" />
+  <Project Path="FormatoTexto/FormatoTexto.csproj" Id="11eb69ba-c21d-46bb-9b75-bec01b21c5c6" />
+  <Project Path="Imagen/Imagen.csproj" Id="2eaf7de3-c4e9-45e3-aaec-a2824fce6e17" />
+  <Project Path="Opacidad/Opacidad.csproj" Id="33096039-d9ed-4506-b6fe-466d10ef897a" />
+  <Project Path="TamañoTexto/TamañoTexto.csproj" Id="af68943a-c5e0-4d8e-9cd5-daad860bee6a" />
+</Solution>
